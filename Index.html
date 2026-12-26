@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#087cf0">
+
+    <title>SPASH WATER | Business ERP</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+  <meta name="theme-color" content="#087cf0">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+    <!-- MOBILE OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-icon">💧</div>
+
+            <div>
+                <h2>SPASH WATER</h2>
+                <small>BUSINESS ERP</small>
+            </div>
+
+        </div>
+
+        <div class="workspace">
+            <small>WORKSPACE</small>
+            <strong>Management System</strong>
+        </div>
+
+        <p class="menu-title">OVERVIEW</p>
+
+        <button class="nav-link active"
+                data-page="dashboard">
+            <span>▦</span> Dashboard
+        </button>
+
+        <p class="menu-title">BUSINESS MANAGEMENT</p>
+
+        <button class="nav-link" data-page="sales">
+            <span>🛒</span> Sales & POS
+        </button>
+
+        <button class="nav-link" data-page="customers">
+            <span>♙</span> Customers
+        </button>
+
+        <button class="nav-link" data-page="inventory">
+            <span>▣</span> Inventory
+        </button>
+
+        <button class="nav-link" data-page="invoices">
+            <span>▤</span> Invoices
+        </button>
+
+        <button class="nav-link" data-page="deliveries">
+            <span>🚚</span> Deliveries
+        </button>
+
+        <button class="nav-link" data-page="expenses">
+            <span>◈</span> Expenses
+        </button>
+
+        <button class="nav-link" data-page="reports">
+            <span>▥</span> Reports
+        </button>
+
+        <p class="menu-title">SYSTEM</p>
+
+        <button class="nav-link" data-page="settings">
+            <span>⚙</span> Settings
+        </button>
+
+        <div class="sidebar-footer">
+            <div class="online-dot"></div>
+            <span>Local workspace</span>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="main-layout">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <button class="icon-button"
+                    id="menuButton"
+                    aria-label="Open menu">
+                ☰
+            </button>
+
+            <div class="top-title">
+                <small>SPASH WATER / MANAGEMENT</small>
+                <strong id="pageTitle">Dashboard</strong>
+            </div>
+
+            <div class="top-actions">
+
+                <button class="icon-button"
+                        id="themeButton"
+                        aria-label="Change theme">
+                    ☾
+                </button>
+
+                <button class="icon-button"
+                        id="notificationButton"
+                        aria-label="Notifications">
+                    ♧
+                    <span class="notification-dot"
+                          id="notificationDot"></span>
+                </button>
+
+                <div class="profile">
+                    <div class="avatar">A</div>
+                    <div class="profile-text">
+                        <strong>Administrator</strong>
+                        <small>Business owner</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- CONTENT -->
+        <main class="content">
+
+            <div id="app"></div>
+
+        </main>
+
+        <footer class="footer">
+            SPASH WATER ERP • Local Business Management
+        </footer>
+
+    </div>
+
+    <!-- NOTIFICATION PANEL -->
+    <div class="notification-panel"
+         id="notificationPanel">
+
+        <div class="section-header">
+            <h3>Notifications</h3>
+            <button class="icon-button"
+                    id="closeNotifications">
+                ×
+            </button>
+        </div>
+
+        <div id="notificationList"></div>
+
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="modal">
+
+        <div class="modal-box">
+
+            <div class="section-header">
+                <h3 id="modalTitle">Details</h3>
+
+                <button class="icon-button"
+                        id="closeModal">
+                    ×
+                </button>
+            </div>
+
+            <div id="modalContent"></div>
+
+        </div>
+
+    </div>
+
+    <!-- MESSAGE -->
+    <div class="toast" id="toast"></div>
+
+</body>
+</html>
